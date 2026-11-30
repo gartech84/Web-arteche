@@ -8,7 +8,7 @@
   "superficie": 215,
   "pisos": 1,
   "estado": "Construido",
-  "materialidad": "Paneles SIP revestidos en WPC",
+  "materialidad": "Paneles SIP revestidos en siding metálico Arratia",
   "programa": [
     "8 Dormitorios",
     "6 Baños",
@@ -55,5 +55,6 @@
       "formato": "Cuadrada",
       "encuadre": "Centro"
     }
-  ]
+  ],
+  "encargo": "Casa Maitenes es una casa de playa de 215 m² y un piso, diseñada a medida en Maitencillo, V Región, y hoy en etapa de proyecto. Es un encargo especial: una casa para una madre y sus dos hijos, cada uno con su propia familia y con espacios separados. Está en un condominio con vegetación costera y orientación nororiente, ideal para el asoleamiento.\n\nLa casa tiene forma de L y abraza un gran patio. Un ala es para el hijo y su familia, con sus dormitorios y baños; la otra es para la hija y su familia, también con dormitorios y baños propios. La madre tiene su dormitorio con clóset y baño. Al centro, el living, el comedor y la cocina reúnen la vida en común y se abren a las terrazas, junto al hall de acceso. Las vistas se privilegian hacia el norte y el oriente para aprovechar el sol.\n\nLa casa se levantará sobre un radier en voladizo, con muros de paneles SIP, cerchas de Metalcon y algunas vigas a la vista en el living. Por dentro irá revestida en madera y por fuera en siding metálico Arratia."
 }
